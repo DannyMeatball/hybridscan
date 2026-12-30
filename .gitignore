@@ -1,0 +1,14 @@
+build/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.zip
+*.log
+__pycache__/
+node_modules/
+test/*.png
+# Drive recordings and connection logs can contain your VIN
+*.csv
+hybridscan_log_*.txt
+toyota_pages_*.txt
