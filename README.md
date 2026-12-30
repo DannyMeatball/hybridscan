@@ -63,6 +63,8 @@ To add a sensor, edit `STD` (standard data) or `HYB` (Prius hybrid data) in `ass
 
 The Gen 3 Prius formulas come from the [PriusChat custom PID thread](https://priuschat.com/threads/geniii-prius-custom-pids-for-torque-app.98693/). Sample replies and cross-checks come from [OBDb/Toyota-Prius #3286](https://github.com/OBDb/Toyota-Prius/pull/3286).
 
+The raw 2010 Prius samples in `test/sim.js` are adapted from [OBDb/Toyota-Prius](https://github.com/OBDb/Toyota-Prius) and remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They are used only for testing and are not in the app. Everything else is under the MIT license.
+
 Not affiliated with or endorsed by Toyota. Prius is a trademark of its owner, used here only to describe compatibility.
 
 [MIT license](LICENSE)
