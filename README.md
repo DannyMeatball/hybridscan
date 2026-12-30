@@ -48,20 +48,6 @@ It does not read ABS, airbag, body or separate transmission computer codes.
 
 **Use HybridScan at your own risk.** It is provided as is, with no warranty, and its readings may be wrong. It does not replace a qualified mechanic. Do not use it while driving. To the fullest extent permitted by law, the authors and contributors are not liable for any injury, damage or loss from using it. Read the full [disclaimer and limitation of liability](DISCLAIMER.md).
 
-## Build
-
-No Gradle or Android Studio needed. On Ubuntu 24.04:
-
-```sh
-sudo apt-get install -y aapt apksigner zipalign dalvik-exchange android-sdk-platform-23 default-jdk-headless nodejs
-node test/test.js
-./build.sh
-```
-
-`test/ui.py` also clicks through the screens in a browser. It needs Python with Playwright.
-
-Set `KEYSTORE` and `KEYSTORE_PASS` to sign with your own key. **Never commit a signing key.** Builds from GitHub Actions use a throwaway key, so they will not install over a release.
-
 ## Code layout
 
 | Path | Purpose |
